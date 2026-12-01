@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+.env
+server/.env
+.env.local
+server/.env.local
+*.log
+server/uploads/doc_cert_*
+server/uploads/lab_report_*
