@@ -1,8 +1,10 @@
-const path = require('path');
 
-const censusDirectory = require(path.join(
-  __dirname,
-  '../../client/public/locations/jharkhandCensus2011.json'
-));
+const censusData = require("./jharkhandCensus2011.json");
 
-module.exports = censusDirectory.districts;
+if (!censusData || !Array.isArray(censusData.districts)) {
+    throw new Error(
+        "Invalid Jharkhand Census JSON: districts array not found"
+    );
+}
+
+module.exports = censusData.districts;
